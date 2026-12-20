@@ -311,7 +311,7 @@ export const RELATIONAL_ALGEBRA = [
     id: 'ra1',
     query: 'Câu 1',
     title: 'Thực đơn: Tên đồ uống, tên danh mục & giá bán',
-    exprHtml: `<span class="ra-op">π</span><sub>TenDU, TenDM, GiaBan</sub> <span class="ra-paren">(</span> <span class="ra-rel">DOUONG</span> <span class="ra-op">⋈</span><sub>DOUONG.MaDM = DANHMUC.MaDM</sub> <span class="ra-rel">DANHMUC</span> <span class="ra-paren">)</span>`,
+    exprHtml: `<span class="ra-op">π</span><sub>TenDU, TenDM, GiaBan</sub> <span class="ra-paren">(</span>&nbsp;<span class="ra-rel">DOUONG</span> <span class="ra-op">⋈</span><sub>DOUONG.MaDM = DANHMUC.MaDM</sub> <span class="ra-rel">DANHMUC</span>&nbsp;<span class="ra-paren">)</span>`,
     sql: `SELECT du.TenDU, dm.TenDM, du.GiaBan\nFROM DOUONG du\nJOIN DANHMUC dm ON du.MaDM = dm.MaDM;`,
     steps: [
       { op: '⋈ Kết nối (Join)', desc: 'Kết bảng DOUONG và DANHMUC theo điều kiện MaDM bằng nhau để ghép mỗi đồ uống với đúng danh mục của nó.' },
@@ -322,7 +322,7 @@ export const RELATIONAL_ALGEBRA = [
     id: 'ra2',
     query: 'Câu 2',
     title: 'Công thức pha chế đồ uống DU05 (Trà đào cam sả)',
-    exprHtml: `<span class="ra-op">π</span><sub>TenNL, DinhLuong, DonViTinh</sub> <span class="ra-paren">(</span> <span class="ra-op">σ</span><sub>MaDU = 'DU05'</sub>(<span class="ra-rel">CONGTHUC</span>) <span class="ra-op">⋈</span><sub>CONGTHUC.MaNL = NGUYENLIEU.MaNL</sub> <span class="ra-rel">NGUYENLIEU</span> <span class="ra-paren">)</span>`,
+    exprHtml: `<span class="ra-op">π</span><sub>TenNL, DinhLuong, DonViTinh</sub> <span class="ra-paren">(</span>&nbsp;<span class="ra-op">σ</span><sub>MaDU = 'DU05'</sub>(<span class="ra-rel">CONGTHUC</span>) <span class="ra-op">⋈</span><sub>CONGTHUC.MaNL = NGUYENLIEU.MaNL</sub> <span class="ra-rel">NGUYENLIEU</span>&nbsp;<span class="ra-paren">)</span>`,
     sql: `SELECT nl.TenNL, ct.DinhLuong, nl.DonViTinh\nFROM CONGTHUC ct\nJOIN NGUYENLIEU nl ON ct.MaNL = nl.MaNL\nWHERE ct.MaDU = 'DU05';`,
     steps: [
       { op: 'σ Phép chọn (Select)', desc: "Đẩy phép chọn xuống sớm trên CONGTHUC với điều kiện MaDU = 'DU05' → chỉ còn 4 dòng nguyên liệu của Trà đào cam sả." },
@@ -334,7 +334,7 @@ export const RELATIONAL_ALGEBRA = [
     id: 'ra6',
     query: 'Câu 6',
     title: 'Các đồ uống chưa bán được ly nào',
-    exprHtml: `<span class="ra-op">π</span><sub>MaDU, TenDU, GiaBan</sub> <span class="ra-paren">(</span> ( <span class="ra-op">π</span><sub>MaDU</sub>(<span class="ra-rel">DOUONG</span>) <span class="ra-op">−</span> <span class="ra-op">π</span><sub>MaDU</sub>(<span class="ra-rel">CT_HOADON</span>) ) <span class="ra-op">⋈</span> <span class="ra-rel">DOUONG</span> <span class="ra-paren">)</span>`,
+    exprHtml: `<span class="ra-op">π</span><sub>MaDU, TenDU, GiaBan</sub> <span class="ra-paren">(</span>&nbsp;( <span class="ra-op">π</span><sub>MaDU</sub>(<span class="ra-rel">DOUONG</span>) <span class="ra-op">−</span> <span class="ra-op">π</span><sub>MaDU</sub>(<span class="ra-rel">CT_HOADON</span>) ) <span class="ra-op">⋈</span> <span class="ra-rel">DOUONG</span>&nbsp;<span class="ra-paren">)</span>`,
     altHtml: `Tương đương (Left Outer Join): <span class="ra-op">π</span><sub>DOUONG.MaDU, TenDU, GiaBan</sub>( <span class="ra-op">σ</span><sub>MaHD IS NULL</sub>( <span class="ra-rel">DOUONG</span> <span class="ra-op">⟕</span><sub>MaDU</sub> <span class="ra-rel">CT_HOADON</span> ) )`,
     sql: `SELECT du.MaDU, du.TenDU, du.GiaBan\nFROM DOUONG du\nLEFT JOIN CT_HOADON ct ON du.MaDU = ct.MaDU\nWHERE ct.MaDU IS NULL;`,
     steps: [

@@ -1533,10 +1533,13 @@ kbd {
 
 .ra-expr {
   font-family: var(--font-mono);
-  font-size: clamp(1.32rem, 2vw, 1.82rem);
+  font-size: clamp(1.02rem, 1.52vw, 1.65rem);
   line-height: 1.62;
   color: var(--ink);
   font-weight: 700;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 .ra-op { color: var(--gold-bright); font-weight: 700; font-size: 1.2em; }
