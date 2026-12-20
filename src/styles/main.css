@@ -1331,15 +1331,15 @@ kbd {
 .sim-controls { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
 .sim-controls-row {
   display: flex;
-  gap: 8px;
-  flex-wrap: nowrap;
+  gap: 7px;
+  flex-wrap: wrap;
   align-items: stretch;
   margin-bottom: 10px;
 }
 .sim-controls-row .btn {
-  padding: 9px 13px;
-  font-size: 14px;
-  flex: 1;
+  padding: 8px 11px;
+  font-size: 13.5px;
+  flex: 1 1 auto;
 }
 .sim-controls-row .btn.btn-reset-auto {
   flex: 0 0 auto;
