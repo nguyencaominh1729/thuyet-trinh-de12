@@ -381,7 +381,7 @@ export const SLIDE_META = [
     speaker: 'Nguyễn Cao Minh (A52337)',
     speakerColor: '#E6B87D',
     world: 'schema',
-    notes: 'Trên màn hình là mô hình 3D trực quan của 8 bảng và 7 quan hệ khóa ngoại. Bạn có thể bấm nút "Xoay 3D" hoặc click trực tiếp vào từng khối bảng để xem PK, FK và ràng buộc, đồng thời mở ảnh ERD gốc và Mô hình quan hệ SQL Server để đối chiếu.',
+    notes: 'Trên màn hình là mô hình 3D trực quan của 8 bảng và 7 quan hệ khóa ngoại. Bạn có thể kéo chuột trực tiếp trên vùng 3D để xoay, nhấp đúp để đặt lại góc nhìn hoặc click trực tiếp vào từng khối bảng để xem PK, FK và ràng buộc, đồng thời mở ảnh ERD gốc và Mô hình quan hệ SQL Server để đối chiếu.',
   },
   {
     index: 4,

@@ -371,7 +371,7 @@ export const SP_THANHTOAN_CASES = {
   HD26: {
     maHD: 'HD26',
     maBan: 'B01',
-    nv: 'NV03 - Phạm Minh Tuấn',
+    nv: 'NV03 - Nguyễn Hoàng Nam',
     beforeStatus: 'Đang phục vụ',
     itemCount: 2,
     total: 115000,
@@ -383,7 +383,7 @@ export const SP_THANHTOAN_CASES = {
   HD28: {
     maHD: 'HD28',
     maBan: 'B03',
-    nv: 'NV05 - Hoàng Đức Nam',
+    nv: 'NV05 - Đỗ Quang Huy',
     beforeStatus: 'Đang phục vụ',
     itemCount: 0,
     total: 0,
@@ -395,7 +395,7 @@ export const SP_THANHTOAN_CASES = {
   HD01: {
     maHD: 'HD01',
     maBan: 'B01',
-    nv: 'NV03 - Phạm Minh Tuấn',
+    nv: 'NV03 - Nguyễn Hoàng Nam',
     beforeStatus: 'Đã thanh toán',
     itemCount: 2,
     total: 124000,

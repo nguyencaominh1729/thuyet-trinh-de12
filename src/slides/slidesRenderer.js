@@ -262,10 +262,14 @@ function slide04Schema3D(ctx) {
               .map(
                 (c) => `
               <div class="col-row">
-                <span class="col-name mono">${c.name}</span>
-                <span class="col-type mono">${c.type}</span>
-                ${c.key ? `<span class="key-badge key-${c.key.includes('PK') ? 'pk' : c.key.includes('FK') ? 'fk' : 'ck'}">${c.key}</span>` : '<span></span>'}
-                <span class="col-note">${c.note}</span>
+                <div class="col-row-top">
+                  <div class="col-row-left">
+                    <span class="col-name mono">${c.name}</span>
+                    <span class="col-type mono">${c.type}</span>
+                  </div>
+                  ${c.key ? `<span class="key-badge key-${c.key.includes('PK') ? 'pk' : c.key.includes('FK') ? 'fk' : 'ck'}">${c.key}</span>` : ''}
+                </div>
+                <div class="col-note">${c.note}</div>
               </div>
             `
               )
